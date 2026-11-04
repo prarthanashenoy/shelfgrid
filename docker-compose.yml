@@ -1,0 +1,92 @@
+name: shelfgrid
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-shelfgrid}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-shelfgrid}
+      POSTGRES_DB: ${POSTGRES_DB:-shelfgrid}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-shelfgrid} -d ${POSTGRES_DB:-shelfgrid}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  migrate:
+    build:
+      context: .
+      dockerfile: docker/migrate.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-shelfgrid}:${POSTGRES_PASSWORD:-shelfgrid}@db:5432/${POSTGRES_DB:-shelfgrid}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  seed:
+    profiles: ["tools"]
+    build:
+      context: .
+      dockerfile: docker/seed.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-shelfgrid}:${POSTGRES_PASSWORD:-shelfgrid}@db:5432/${POSTGRES_DB:-shelfgrid}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  catalog-service:
+    build:
+      context: .
+      dockerfile: services/catalog-service/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-shelfgrid}:${POSTGRES_PASSWORD:-shelfgrid}@db:5432/${POSTGRES_DB:-shelfgrid}
+      OPENLIBRARY_BASE_URL: ${OPENLIBRARY_BASE_URL:-https://openlibrary.org}
+      OPENLIBRARY_TIMEOUT_SECONDS: ${OPENLIBRARY_TIMEOUT_SECONDS:-6}
+      SEED_BOOKS_PATH: /app/data/seed_books.json
+    ports:
+      - "${CATALOG_PORT:-8001}:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  tracker-service:
+    build:
+      context: .
+      dockerfile: services/tracker-service/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-shelfgrid}:${POSTGRES_PASSWORD:-shelfgrid}@db:5432/${POSTGRES_DB:-shelfgrid}
+    ports:
+      - "${TRACKER_PORT:-8002}:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  insights-service:
+    build:
+      context: .
+      dockerfile: services/insights-service/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-shelfgrid}:${POSTGRES_PASSWORD:-shelfgrid}@db:5432/${POSTGRES_DB:-shelfgrid}
+    ports:
+      - "${INSIGHTS_PORT:-8003}:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    depends_on:
+      - catalog-service
+      - tracker-service
+      - insights-service
+
+volumes:
+  db-data:
