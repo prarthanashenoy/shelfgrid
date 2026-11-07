@@ -1,0 +1,445 @@
+[
+  {
+    "external_key": "gutenberg:1342",
+    "title": "Pride and Prejudice",
+    "authors": "Jane Austen",
+    "first_publish_year": 1813,
+    "page_count": 279,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Romance"
+    ],
+    "cover_id": null,
+    "description": "Elizabeth Bennet and Mr Darcy circle each other through drawing rooms, letters and a family scandal.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2701",
+    "title": "Moby-Dick",
+    "authors": "Herman Melville",
+    "first_publish_year": 1851,
+    "page_count": 720,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Adventure"
+    ],
+    "cover_id": null,
+    "description": "Ishmael ships on the Pequod and learns that captain Ahab is hunting one particular whale.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:84",
+    "title": "Frankenstein",
+    "authors": "Mary Shelley",
+    "first_publish_year": 1818,
+    "page_count": 280,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Science Fiction"
+    ],
+    "cover_id": null,
+    "description": "A young scientist assembles a living creature and then abandons it.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:345",
+    "title": "Dracula",
+    "authors": "Bram Stoker",
+    "first_publish_year": 1897,
+    "page_count": 418,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Horror"
+    ],
+    "cover_id": null,
+    "description": "Letters and diaries track a count from the Carpathians to the streets of London.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:11",
+    "title": "Alice's Adventures in Wonderland",
+    "authors": "Lewis Carroll",
+    "first_publish_year": 1865,
+    "page_count": 200,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Children"
+    ],
+    "cover_id": null,
+    "description": "Alice follows a rabbit down a hole and argues with everything she meets.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:35",
+    "title": "The Time Machine",
+    "authors": "H. G. Wells",
+    "first_publish_year": 1895,
+    "page_count": 118,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Science Fiction"
+    ],
+    "cover_id": null,
+    "description": "A Victorian inventor travels to the year 802,701 and finds two human species.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:64317",
+    "title": "The Great Gatsby",
+    "authors": "F. Scott Fitzgerald",
+    "first_publish_year": 1925,
+    "page_count": 180,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "A neighbour on Long Island spends one summer watching Jay Gatsby's parties.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:36",
+    "title": "The War of the Worlds",
+    "authors": "H. G. Wells",
+    "first_publish_year": 1898,
+    "page_count": 192,
+    "subjects": [
+      "Fiction",
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Cylinders land in Surrey and southern England empties out.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1661",
+    "title": "The Adventures of Sherlock Holmes",
+    "authors": "Arthur Conan Doyle",
+    "first_publish_year": 1892,
+    "page_count": 307,
+    "subjects": [
+      "Fiction",
+      "Mystery",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Twelve cases narrated by Dr Watson from 221B Baker Street.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:120",
+    "title": "Treasure Island",
+    "authors": "Robert Louis Stevenson",
+    "first_publish_year": 1883,
+    "page_count": 292,
+    "subjects": [
+      "Fiction",
+      "Adventure",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Jim Hawkins leaves the Admiral Benbow with a map and a crew that is not what it seems.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:520",
+    "title": "The Metamorphosis",
+    "authors": "Franz Kafka",
+    "first_publish_year": 1915,
+    "page_count": 201,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Gregor Samsa wakes up as an insect and his family adjusts badly.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2680",
+    "title": "Meditations",
+    "authors": "Marcus Aurelius",
+    "first_publish_year": 180,
+    "page_count": 254,
+    "subjects": [
+      "Nonfiction",
+      "Philosophy",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Private notes on duty, mortality and self-control, written by a Roman emperor.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1497",
+    "title": "The Republic",
+    "authors": "Plato",
+    "first_publish_year": -380,
+    "page_count": 416,
+    "subjects": [
+      "Nonfiction",
+      "Philosophy",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Socratic dialogue on justice, the city and the education of its guardians.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:98",
+    "title": "A Tale of Two Cities",
+    "authors": "Charles Dickens",
+    "first_publish_year": 1859,
+    "page_count": 489,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "History"
+    ],
+    "cover_id": null,
+    "description": "London and Paris before and during the French Revolution.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1399",
+    "title": "Anna Karenina",
+    "authors": "Leo Tolstoy",
+    "first_publish_year": 1878,
+    "page_count": 964,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Romance"
+    ],
+    "cover_id": null,
+    "description": "Two marriages and one affair, told across Russian estates and ballrooms.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2554",
+    "title": "Crime and Punishment",
+    "authors": "Fyodor Dostoevsky",
+    "first_publish_year": 1866,
+    "page_count": 671,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "A student in St Petersburg talks himself into a murder and then cannot leave it alone.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1260",
+    "title": "Jane Eyre",
+    "authors": "Charlotte Brontë",
+    "first_publish_year": 1847,
+    "page_count": 532,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Romance"
+    ],
+    "cover_id": null,
+    "description": "A governess at Thornfield Hall finds the house keeps a secret on the third floor.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:768",
+    "title": "Wuthering Heights",
+    "authors": "Emily Brontë",
+    "first_publish_year": 1847,
+    "page_count": 416,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Romance"
+    ],
+    "cover_id": null,
+    "description": "Two households on the moors and a grudge that outlives its owners.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:514",
+    "title": "Little Women",
+    "authors": "Louisa May Alcott",
+    "first_publish_year": 1868,
+    "page_count": 449,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Children"
+    ],
+    "cover_id": null,
+    "description": "Four sisters grow up in Massachusetts while their father is away at war.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1727",
+    "title": "The Odyssey",
+    "authors": "Homer",
+    "first_publish_year": -700,
+    "page_count": 541,
+    "subjects": [
+      "Poetry",
+      "Classics",
+      "Epic"
+    ],
+    "cover_id": null,
+    "description": "Ten years of detours between Troy and Ithaca, translated by Samuel Butler.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1322",
+    "title": "Leaves of Grass",
+    "authors": "Walt Whitman",
+    "first_publish_year": 1855,
+    "page_count": 145,
+    "subjects": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Free verse about the body, the republic and the ordinary work of living.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2009",
+    "title": "On the Origin of Species",
+    "authors": "Charles Darwin",
+    "first_publish_year": 1859,
+    "page_count": 502,
+    "subjects": [
+      "Nonfiction",
+      "Science",
+      "Biology"
+    ],
+    "cover_id": null,
+    "description": "The argument for natural selection, built from observations and breeding records.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:205",
+    "title": "Walden",
+    "authors": "Henry David Thoreau",
+    "first_publish_year": 1854,
+    "page_count": 352,
+    "subjects": [
+      "Nonfiction",
+      "Nature",
+      "Philosophy"
+    ],
+    "cover_id": null,
+    "description": "Two years in a cabin by a pond, with a ledger of what it cost.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:174",
+    "title": "The Picture of Dorian Gray",
+    "authors": "Oscar Wilde",
+    "first_publish_year": 1890,
+    "page_count": 254,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "A portrait ages while its subject does not.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:145",
+    "title": "Middlemarch",
+    "authors": "George Eliot",
+    "first_publish_year": 1871,
+    "page_count": 904,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "Provincial English life, two marriages and a lot of unfinished ambition.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "seed:dune",
+    "title": "Dune",
+    "authors": "Frank Herbert",
+    "first_publish_year": 1965,
+    "page_count": 412,
+    "subjects": [
+      "Fiction",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "cover_id": null,
+    "description": "Paul Atreides arrives on Arrakis, where the spice and the sandworms decide everything.",
+    "source": "seed"
+  },
+  {
+    "external_key": "seed:the-hobbit",
+    "title": "The Hobbit",
+    "authors": "J. R. R. Tolkien",
+    "first_publish_year": 1937,
+    "page_count": 310,
+    "subjects": [
+      "Fiction",
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover_id": null,
+    "description": "Bilbo Baggins leaves Bag End with thirteen dwarves and a wizard.",
+    "source": "seed"
+  },
+  {
+    "external_key": "seed:foundation",
+    "title": "Foundation",
+    "authors": "Isaac Asimov",
+    "first_publish_year": 1951,
+    "page_count": 244,
+    "subjects": [
+      "Fiction",
+      "Science Fiction"
+    ],
+    "cover_id": null,
+    "description": "Hari Seldon predicts the fall of the Galactic Empire and plans for the gap.",
+    "source": "seed"
+  },
+  {
+    "external_key": "seed:neuromancer",
+    "title": "Neuromancer",
+    "authors": "William Gibson",
+    "first_publish_year": 1984,
+    "page_count": 271,
+    "subjects": [
+      "Fiction",
+      "Science Fiction",
+      "Cyberpunk"
+    ],
+    "cover_id": null,
+    "description": "A burned-out console cowboy is hired for one last run through the networks.",
+    "source": "seed"
+  },
+  {
+    "external_key": "seed:left-hand-of-darkness",
+    "title": "The Left Hand of Darkness",
+    "authors": "Ursula K. Le Guin",
+    "first_publish_year": 1969,
+    "page_count": 304,
+    "subjects": [
+      "Fiction",
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover_id": null,
+    "description": "An envoy on the winter world of Gethen tries to understand a people without fixed gender.",
+    "source": "seed"
+  }
+]
