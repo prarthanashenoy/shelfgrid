@@ -1,0 +1,148 @@
+@use "../../shared/scss/tokens" as t;
+@use "../../shared/scss/mixins" as m;
+
+:host {
+  @include t.tokens;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--sg-font-ui);
+  color: var(--sg-ink);
+  background: var(--sg-paper);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 14px 24px;
+  background: var(--sg-paper-raised);
+  border-bottom: 1px solid var(--sg-line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--sg-accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.name {
+  font-family: var(--sg-font-serif);
+  font-size: 19px;
+  letter-spacing: 0.01em;
+}
+
+nav {
+  display: flex;
+  gap: 4px;
+}
+
+.tab {
+  font-family: var(--sg-font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sg-ink-soft);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  padding: 7px 14px;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--sg-accent-soft);
+  }
+
+  &:focus-visible {
+    @include m.focus-ring;
+  }
+}
+
+.tab.is-active {
+  color: var(--sg-accent);
+  background: var(--sg-accent-soft);
+}
+
+.hint {
+  margin-left: auto;
+
+  @include m.label;
+
+  font-size: 10px;
+}
+
+main {
+  flex: 1;
+  padding: 20px 24px 40px;
+}
+
+.view[hidden] {
+  display: none !important;
+}
+
+.catalog-view {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 20px;
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 84px;
+}
+
+.shelves-view,
+.insights-view {
+  display: block;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  border-top: 1px solid var(--sg-line);
+  font-size: 12px;
+  color: var(--sg-ink-faint);
+}
+
+.toast {
+  margin-left: auto;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--sg-accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.toast[hidden] {
+  display: none;
+}
+
+@media (width <= 980px) {
+  .catalog-view {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rail {
+    position: static;
+  }
+}

@@ -1,0 +1,23 @@
+@use "../../shared/scss/tokens" as t;
+
+:root {
+  @include t.tokens;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--sg-paper);
+  color: var(--sg-ink);
+  font-family: var(--sg-font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+}

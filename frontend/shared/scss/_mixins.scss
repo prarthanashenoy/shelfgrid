@@ -1,0 +1,52 @@
+@use "tokens" as t;
+
+@mixin surface {
+  background: var(--sg-paper-raised);
+  border: 1px solid var(--sg-line);
+  border-radius: var(--sg-radius);
+}
+
+@mixin label {
+  font-family: var(--sg-font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sg-ink-faint);
+}
+
+@mixin button-base {
+  font-family: var(--sg-font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--sg-accent);
+  background: var(--sg-accent);
+  color: #fff;
+  cursor: pointer;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+
+  &:disabled {
+    opacity: 50%;
+    cursor: not-allowed;
+  }
+}
+
+@mixin focus-ring {
+  outline: 2px solid var(--sg-amber);
+  outline-offset: 2px;
+}
+
+@mixin chip {
+  display: inline-block;
+  font-family: var(--sg-font-ui);
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--sg-accent-soft);
+  color: var(--sg-accent);
+}

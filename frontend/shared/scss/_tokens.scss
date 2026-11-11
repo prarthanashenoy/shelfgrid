@@ -1,0 +1,35 @@
+// Shared design tokens. The shell puts them on :root, and every component
+// re-declares them on :host so it still renders when mounted on its own.
+$ink: #17181c;
+$ink-soft: #4b4e57;
+$ink-faint: #7b7e88;
+$paper: #f7f4ee;
+$paper-raised: #fffdf9;
+$line: #ddd6c8;
+$accent: #2f5d50;
+$accent-soft: #dbe6e0;
+$amber: #b4643c;
+$amber-soft: #f4e3d8;
+$radius: 10px;
+$shadow: 0 1px 2px rgb(23 24 28 / 8%), 0 8px 24px rgb(23 24 28 / 6%);
+$font-ui: -apple-system, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+$font-serif: "Iowan Old Style", "Palatino Linotype", georgia, serif;
+
+@mixin tokens {
+  --sg-ink: #{$ink};
+  --sg-ink-soft: #{$ink-soft};
+  --sg-ink-faint: #{$ink-faint};
+  --sg-paper: #{$paper};
+  --sg-paper-raised: #{$paper-raised};
+  --sg-line: #{$line};
+  --sg-accent: #{$accent};
+  --sg-accent-soft: #{$accent-soft};
+  --sg-amber: #{$amber};
+  --sg-amber-soft: #{$amber-soft};
+  --sg-radius: #{$radius};
+  --sg-shadow: #{$shadow};
+  --sg-font-ui: #{$font-ui};
+  --sg-font-serif: #{$font-serif};
+  --sg-gap: 16px;
+  --sg-gap-sm: 8px;
+}
