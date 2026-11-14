@@ -1,0 +1,438 @@
+{
+  "shelf_items": [
+    {
+      "book_key": "gutenberg:1342",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:84",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:345",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:11",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:35",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:64317",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:36",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:120",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:520",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:1497",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:98",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:1399",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:2554",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:1260",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:768",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:514",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:1322",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:2009",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "gutenberg:205",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "gutenberg:174",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "gutenberg:145",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "seed:left-hand-of-darkness",
+      "shelf": "want-to-read"
+    }
+  ],
+  "logs": [
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-09-01",
+      "pages_read": 40
+    },
+    {
+      "book_key": "gutenberg:768",
+      "log_date": "2026-09-03",
+      "pages_read": 18,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-09-06",
+      "pages_read": 12
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-09-09",
+      "pages_read": 52,
+      "note": "Slow chapter, worth it."
+    },
+    {
+      "book_key": "gutenberg:1322",
+      "log_date": "2026-09-09",
+      "pages_read": 20,
+      "note": "Took notes on the argument in chapter four."
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-09-10",
+      "pages_read": 15
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-09-11",
+      "pages_read": 45,
+      "note": "Reread the last ten pages twice."
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "log_date": "2026-09-12",
+      "pages_read": 20
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "log_date": "2026-09-13",
+      "pages_read": 35
+    },
+    {
+      "book_key": "gutenberg:1497",
+      "log_date": "2026-09-14",
+      "pages_read": 28,
+      "note": "Good commute reading."
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-09-18",
+      "pages_read": 28
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-09-22",
+      "pages_read": 60,
+      "note": "Took notes on the argument in chapter four."
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "log_date": "2026-09-25",
+      "pages_read": 28
+    },
+    {
+      "book_key": "gutenberg:1260",
+      "log_date": "2026-09-28",
+      "pages_read": 8,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-09-30",
+      "pages_read": 20,
+      "note": "Slow chapter, worth it."
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "log_date": "2026-09-30",
+      "pages_read": 25,
+      "note": "Finished in one sitting."
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-10-01",
+      "pages_read": 18,
+      "note": "Took notes on the argument in chapter four."
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "log_date": "2026-10-01",
+      "pages_read": 30,
+      "note": "Took notes on the argument in chapter four."
+    },
+    {
+      "book_key": "gutenberg:2554",
+      "log_date": "2026-10-01",
+      "pages_read": 35,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-10-01",
+      "pages_read": 32
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "log_date": "2026-10-02",
+      "pages_read": 28,
+      "note": "Better after a second start."
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-10-03",
+      "pages_read": 52,
+      "note": "Good commute reading."
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-10-08",
+      "pages_read": 18
+    },
+    {
+      "book_key": "gutenberg:1399",
+      "log_date": "2026-10-12",
+      "pages_read": 28
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-10-12",
+      "pages_read": 30
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-10-13",
+      "pages_read": 12
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "log_date": "2026-10-15",
+      "pages_read": 22,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:64317",
+      "log_date": "2026-10-15",
+      "pages_read": 8,
+      "note": "Read on the train, lost track of the stop."
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "log_date": "2026-10-16",
+      "pages_read": 18,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:768",
+      "log_date": "2026-10-17",
+      "pages_read": 18
+    },
+    {
+      "book_key": "gutenberg:98",
+      "log_date": "2026-10-17",
+      "pages_read": 52,
+      "note": "Reread the last ten pages twice."
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-10-21",
+      "pages_read": 18,
+      "note": "Finished in one sitting."
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-10-21",
+      "pages_read": 45
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-10-22",
+      "pages_read": 20
+    },
+    {
+      "book_key": "gutenberg:1727",
+      "log_date": "2026-10-23",
+      "pages_read": 8
+    },
+    {
+      "book_key": "gutenberg:1260",
+      "log_date": "2026-10-28",
+      "pages_read": 28,
+      "note": "The footnotes are half the book."
+    },
+    {
+      "book_key": "gutenberg:768",
+      "log_date": "2026-10-29",
+      "pages_read": 60,
+      "note": "Reread the last ten pages twice."
+    },
+    {
+      "book_key": "gutenberg:2554",
+      "log_date": "2026-11-02",
+      "pages_read": 25
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-11-03",
+      "pages_read": 25
+    },
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-11-04",
+      "pages_read": 35
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-11-05",
+      "pages_read": 12
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-11-05",
+      "pages_read": 18
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-11-10",
+      "pages_read": 25,
+      "note": "Long evening, only a few pages."
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-11-10",
+      "pages_read": 15
+    },
+    {
+      "book_key": "gutenberg:1322",
+      "log_date": "2026-11-15",
+      "pages_read": 35,
+      "note": "Long evening, only a few pages."
+    },
+    {
+      "book_key": "gutenberg:768",
+      "log_date": "2026-11-15",
+      "pages_read": 22
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-11-23",
+      "pages_read": 52,
+      "note": "The footnotes are half the book."
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-11-25",
+      "pages_read": 25
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "log_date": "2026-11-27",
+      "pages_read": 22
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-11-27",
+      "pages_read": 32,
+      "note": "Skimmed the middle, then slowed down."
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-11-28",
+      "pages_read": 30
+    },
+    {
+      "book_key": "gutenberg:2554",
+      "log_date": "2026-12-01",
+      "pages_read": 60
+    },
+    {
+      "book_key": "gutenberg:768",
+      "log_date": "2026-12-01",
+      "pages_read": 8,
+      "note": "Reread the last ten pages twice."
+    },
+    {
+      "book_key": "gutenberg:1322",
+      "log_date": "2026-12-02",
+      "pages_read": 35
+    },
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-12-03",
+      "pages_read": 28,
+      "note": "Better after a second start."
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-12-03",
+      "pages_read": 12
+    },
+    {
+      "book_key": "gutenberg:98",
+      "log_date": "2026-12-06",
+      "pages_read": 40
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-12-07",
+      "pages_read": 52
+    },
+    {
+      "book_key": "gutenberg:98",
+      "log_date": "2026-12-08",
+      "pages_read": 15
+    },
+    {
+      "book_key": "gutenberg:1260",
+      "log_date": "2026-12-11",
+      "pages_read": 60,
+      "note": "The footnotes are half the book."
+    }
+  ]
+}
