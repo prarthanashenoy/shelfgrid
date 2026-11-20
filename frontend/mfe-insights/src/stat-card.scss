@@ -1,0 +1,36 @@
+@use "../../shared/scss/tokens" as t;
+@use "../../shared/scss/mixins" as m;
+
+:host {
+  @include t.tokens;
+
+  display: block;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+
+  @include m.surface;
+}
+
+.label {
+  @include m.label;
+
+  font-size: 10px;
+}
+
+.value {
+  font-family: var(--sg-font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.hint {
+  font-size: 11px;
+  color: var(--sg-ink-faint);
+}

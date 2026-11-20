@@ -1,0 +1,54 @@
+@use "../../shared/scss/tokens" as t;
+@use "../../shared/scss/mixins" as m;
+
+:host {
+  @include t.tokens;
+
+  display: block;
+}
+
+.head {
+  margin-bottom: 14px;
+}
+
+h2 {
+  margin: 0;
+  font-family: var(--sg-font-serif);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.sub {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--sg-ink-faint);
+}
+
+.error {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--sg-amber);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (width <= 980px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
