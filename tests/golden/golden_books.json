@@ -1,0 +1,141 @@
+[
+  {
+    "external_key": "gutenberg:1342",
+    "title": "Pride and Prejudice",
+    "authors": "Jane Austen",
+    "first_publish_year": 1813,
+    "page_count": 279,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Romance"
+    ],
+    "description": "Elizabeth Bennet and Mr Darcy circle each other through drawing rooms, letters and a family scandal.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2701",
+    "title": "Moby-Dick",
+    "authors": "Herman Melville",
+    "first_publish_year": 1851,
+    "page_count": 720,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Adventure"
+    ],
+    "description": "Ishmael ships on the Pequod and learns that captain Ahab is hunting one particular whale.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:84",
+    "title": "Frankenstein",
+    "authors": "Mary Shelley",
+    "first_publish_year": 1818,
+    "page_count": 280,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Science Fiction"
+    ],
+    "description": "A young scientist assembles a living creature and then abandons it.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:345",
+    "title": "Dracula",
+    "authors": "Bram Stoker",
+    "first_publish_year": 1897,
+    "page_count": 418,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Horror"
+    ],
+    "description": "Letters and diaries track a count from the Carpathians to the streets of London.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:11",
+    "title": "Alice's Adventures in Wonderland",
+    "authors": "Lewis Carroll",
+    "first_publish_year": 1865,
+    "page_count": 200,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Children"
+    ],
+    "description": "Alice follows a rabbit down a hole and argues with everything she meets.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:35",
+    "title": "The Time Machine",
+    "authors": "H. G. Wells",
+    "first_publish_year": 1895,
+    "page_count": 118,
+    "subjects": [
+      "Fiction",
+      "Classics",
+      "Science Fiction"
+    ],
+    "description": "A Victorian inventor travels to the year 802,701 and finds two human species.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:1661",
+    "title": "The Adventures of Sherlock Holmes",
+    "authors": "Arthur Conan Doyle",
+    "first_publish_year": 1892,
+    "page_count": 307,
+    "subjects": [
+      "Fiction",
+      "Mystery",
+      "Classics"
+    ],
+    "description": "Twelve cases narrated by Dr Watson from 221B Baker Street.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:120",
+    "title": "Treasure Island",
+    "authors": "Robert Louis Stevenson",
+    "first_publish_year": 1883,
+    "page_count": 292,
+    "subjects": [
+      "Fiction",
+      "Adventure",
+      "Classics"
+    ],
+    "description": "Jim Hawkins leaves the Admiral Benbow with a map and a crew that is not what it seems.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:520",
+    "title": "The Metamorphosis",
+    "authors": "Franz Kafka",
+    "first_publish_year": 1915,
+    "page_count": 201,
+    "subjects": [
+      "Fiction",
+      "Classics"
+    ],
+    "description": "Gregor Samsa wakes up as an insect and his family adjusts badly.",
+    "source": "gutenberg"
+  },
+  {
+    "external_key": "gutenberg:2680",
+    "title": "Meditations",
+    "authors": "Marcus Aurelius",
+    "first_publish_year": 180,
+    "page_count": 254,
+    "subjects": [
+      "Nonfiction",
+      "Philosophy",
+      "Classics"
+    ],
+    "description": "Private notes on duty, mortality and self-control, written by a Roman emperor.",
+    "source": "gutenberg"
+  }
+]

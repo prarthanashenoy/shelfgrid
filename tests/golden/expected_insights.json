@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "total_books_finished": 4,
+    "total_pages_read": 700,
+    "books_tracked": 10,
+    "log_entries": 25
+  },
+  "by_subject": [
+    {
+      "subject": "Classics",
+      "books": 10,
+      "pages": 700
+    },
+    {
+      "subject": "Fiction",
+      "books": 9,
+      "pages": 632
+    },
+    {
+      "subject": "Adventure",
+      "books": 2,
+      "pages": 64
+    },
+    {
+      "subject": "Science Fiction",
+      "books": 2,
+      "pages": 170
+    },
+    {
+      "subject": "Children",
+      "books": 1,
+      "pages": 78
+    },
+    {
+      "subject": "Horror",
+      "books": 1,
+      "pages": 82
+    },
+    {
+      "subject": "Mystery",
+      "books": 1,
+      "pages": 0
+    },
+    {
+      "subject": "Nonfiction",
+      "books": 1,
+      "pages": 68
+    },
+    {
+      "subject": "Philosophy",
+      "books": 1,
+      "pages": 68
+    },
+    {
+      "subject": "Romance",
+      "books": 1,
+      "pages": 128
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-10",
+      "pages": 426,
+      "entries": 14
+    },
+    {
+      "month": "2026-11",
+      "pages": 274,
+      "entries": 11
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "shelf_items": [
+    {
+      "book_key": "gutenberg:1342",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:84",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:345",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:11",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:35",
+      "shelf": "reading"
+    },
+    {
+      "book_key": "gutenberg:1661",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "gutenberg:120",
+      "shelf": "want-to-read"
+    },
+    {
+      "book_key": "gutenberg:520",
+      "shelf": "finished"
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "shelf": "reading"
+    }
+  ],
+  "logs": [
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-10-02",
+      "pages_read": 42,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-10-02",
+      "pages_read": 42,
+      "note": "Longer stretch on the weekend."
+    },
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-10-03",
+      "pages_read": 22,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-10-03",
+      "pages_read": 26,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:520",
+      "log_date": "2026-10-08",
+      "pages_read": 42,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-10-09",
+      "pages_read": 42,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-10-12",
+      "pages_read": 10,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-10-19",
+      "pages_read": 42,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-10-22",
+      "pages_read": 42,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "log_date": "2026-10-23",
+      "pages_read": 10,
+      "note": "Longer stretch on the weekend."
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-10-24",
+      "pages_read": 30,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "log_date": "2026-10-25",
+      "pages_read": 36,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-10-27",
+      "pages_read": 14,
+      "note": "Reread a favourite chapter."
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-10-28",
+      "pages_read": 26,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-11-06",
+      "pages_read": 22,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-11-06",
+      "pages_read": 30,
+      "note": "Reread a favourite chapter."
+    },
+    {
+      "book_key": "gutenberg:2680",
+      "log_date": "2026-11-07",
+      "pages_read": 22,
+      "note": "Longer stretch on the weekend."
+    },
+    {
+      "book_key": "gutenberg:1342",
+      "log_date": "2026-11-11",
+      "pages_read": 22,
+      "note": "Longer stretch on the weekend."
+    },
+    {
+      "book_key": "gutenberg:35",
+      "log_date": "2026-11-12",
+      "pages_read": 36,
+      "note": null
+    },
+    {
+      "book_key": "gutenberg:11",
+      "log_date": "2026-11-17",
+      "pages_read": 14,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-11-17",
+      "pages_read": 42,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:84",
+      "log_date": "2026-11-18",
+      "pages_read": 22,
+      "note": "Longer stretch on the weekend."
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-11-20",
+      "pages_read": 14,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:2701",
+      "log_date": "2026-11-25",
+      "pages_read": 36,
+      "note": "Short sitting before bed."
+    },
+    {
+      "book_key": "gutenberg:345",
+      "log_date": "2026-11-27",
+      "pages_read": 14,
+      "note": "Longer stretch on the weekend."
+    }
+  ]
+}
