@@ -1,0 +1,93 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  DATABASE_URL: postgresql+psycopg://shelfgrid:shelfgrid@localhost:5432/shelfgrid_test
+  TEST_DATABASE_URL: postgresql+psycopg://shelfgrid:shelfgrid@localhost:5432/shelfgrid_test
+
+jobs:
+  lint-and-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: pip install -r requirements-dev.txt ruff mypy
+      - run: ruff check services scripts
+      - run: mypy app
+        working-directory: services/catalog-service
+      - run: mypy app
+        working-directory: services/tracker-service
+      - run: mypy app
+        working-directory: services/insights-service
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run typecheck
+        working-directory: frontend
+      - run: npm run lint
+        working-directory: frontend
+
+  backend-tests:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: shelfgrid
+          POSTGRES_PASSWORD: shelfgrid
+          POSTGRES_DB: shelfgrid_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U shelfgrid"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: pytest
+        working-directory: services/catalog-service
+      - run: pytest
+        working-directory: services/tracker-service
+      - run: pytest
+        working-directory: services/insights-service
+
+  frontend-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run build
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+
+  docker-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f services/catalog-service/Dockerfile .
+      - run: docker build -f services/tracker-service/Dockerfile .
+      - run: docker build -f services/insights-service/Dockerfile .
+      - run: docker build -f nginx/Dockerfile .
